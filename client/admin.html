@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Geographical dictionary</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="site-title">Geographical dictionary</h1>
+            <div class="nav-links">
+                <button class="lang-switch" onclick="switchLanguage()">
+                    <span class="lang-en">PL</span>
+                    <span class="lang-pl">EN</span>
+                </button>
+                <a href="/index.html" data-en="Home" data-pl="Strona główna">Home</a>
+                <span id="authLinks"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container admin-container">
+        <h2 data-en="Admin Panel" data-pl="Panel administratora">Admin Panel</h2>
+        
+        <div class="admin-stats" id="stats">
+            <div class="loading" data-en="Loading..." data-pl="Ładowanie...">Loading...</div>
+        </div>
+
+        <div class="admin-tabs">
+            <button class="tab-btn active" onclick="switchTab('users')" data-en="Users" data-pl="Użytkownicy">Users</button>
+            <button class="tab-btn" onclick="switchTab('locations')" data-en="Locations" data-pl="Lokalizacje">Locations</button>
+        </div>
+
+        <div id="usersTab" class="tab-content active">
+            <div id="usersTable"></div>
+        </div>
+
+        <div id="locationsTab" class="tab-content">
+            <button class="btn-primary"
+                    onclick="showAddLocationModal()"
+                    data-en="Add Location"
+                    data-pl="Dodaj lokalizację">
+                Add Location
+            </button>
+
+           <div class="search-header" style="margin-top: 32px">
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="adminLocationSearch"
+                        placeholder="Search locations..."
+                        data-placeholder-en="Search locations..."
+                        data-placeholder-pl="Szukaj lokalizacji..."
+                    >
+                </div>
+            </div>
+
+            <div id="locationsTable"></div>
+        </div>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/admin.js"></script>
+    <script src="/static/js/translations.js"></script>
+</body>
+</html>

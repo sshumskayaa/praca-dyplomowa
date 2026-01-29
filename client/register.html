@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Geographical dictionary</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="site-title">Geographical dictionary</h1>
+            <div class="nav-links">
+                <button class="lang-switch" onclick="switchLanguage()">
+                    <span class="lang-en">PL</span>
+                    <span class="lang-pl">EN</span>
+                </button>
+                <a href="/index.html" data-en="Home" data-pl="Strona główna">Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="auth-container">
+        <div class="auth-box fade-in">
+            <h2 data-en="Register" data-pl="Zarejestruj się">Register</h2>
+            <form id="registerForm" onsubmit="handleRegister(event)">
+                <div class="form-group">
+                    <label data-en="Email" data-pl="E-mail">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label data-en="Nickname" data-pl="Nick">Nickname</label>
+                    <input type="text" id="nickname" required>
+                </div>
+                <div class="form-group">
+                    <label data-en="Password" data-pl="Hasło">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn-primary" data-en="Register" data-pl="Zarejestruj się">Register</button>
+                <div id="error" class="error"></div>
+            </form>
+            <p class="auth-link">
+                <span data-en="Already have an account?" data-pl="Masz już konto?">Already have an account?</span>
+                <a href="/login.html" data-en="Login" data-pl="Zaloguj się">Login</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/translations.js"></script>
+</body>
+</html>

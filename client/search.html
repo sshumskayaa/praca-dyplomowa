@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - Geographical dictionary</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="site-title">Geographical dictionary</h1>
+            <div class="nav-links">
+                <button class="lang-switch" onclick="switchLanguage()">
+                    <span class="lang-en">PL</span>
+                    <span class="lang-pl">EN</span>
+                </button>
+                <a href="/index.html" data-en="Home" data-pl="Strona główna">Home</a>
+                <span id="authLinks"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="search-header">
+            <h2 data-en="Search Results" data-pl="Wyniki wyszukiwania">Search Results</h2>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search..." data-placeholder-en="Search..." data-placeholder-pl="Szukaj...">
+                <button onclick="performSearch()" data-en="Search" data-pl="Szukaj">Search</button>
+            </div>
+        </div>
+
+
+        <div id="results" class="results-grid"></div>
+    </main>
+
+    <script src="/static/js/app.js?v=2"></script>
+    <script src="/static/js/search.js?"></script>
+    <script src="/static/js/translations.js?v=2"></script>
+</body>
+</html>

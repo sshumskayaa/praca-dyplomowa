@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Johann Georg Knie, 1845</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="site-title">Geographical dictionary</h1>
+            <div class="nav-links">
+                <button class="lang-switch" onclick="switchLanguage()">
+                    <span class="lang-en">PL</span>
+                    <span class="lang-pl">EN</span>
+                </button>
+                <a href="/index.html" data-en="Home" data-pl="Strona główna">Home</a>
+                <span id="authLinks"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title fade-in" data-en="Johann Georg Knie, 1845" data-pl="Johann Georg Knie, 1845">Johann Georg Knie, 1845</h2>
+            <p class="hero-subtitle slide-in" data-en="Alphabetical-Statistical-Topographic Features of Lands, Towns, Cities and Other Localities" data-pl="Alfabetyczno-statystyczno-topograficzny przegląd wsi, miasteczek, miast i innych miejscowości">Alphabetical-Statistical-Topographic Features of Lands, Towns, Cities and Other Localities</p>
+            
+            <div class="search-box scale-in">
+                <input type="text" id="searchInput" placeholder="Search localities..." data-placeholder-en="Search localities..." data-placeholder-pl="Szukaj miejscowości...">
+                <button onclick="performSearch()" data-en="Search" data-pl="Szukaj">Search</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/translations.js"></script>
+</body>
+</html>

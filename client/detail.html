@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Details - Geographical dictionary</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="site-title">Geographical dictionary</h1>
+            <div class="nav-links">
+                <button class="lang-switch" onclick="switchLanguage()">
+                    <span class="lang-en">PL</span>
+                    <span class="lang-pl">EN</span>
+                </button>
+                <a href="/index.html" data-en="Home" data-pl="Strona główna">Home</a>
+                <span id="authLinks"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div id="locationDetail">
+            <div class="loading" data-en="Loading..." data-pl="Ładowanie...">Loading...</div>
+        </div>
+    </main>
+
+        <div id="pdfModal" style="
+        display:none;
+        position:fixed;
+        top:0; left:0;
+        width:100%; height:100%;
+        background:rgba(0,0,0,0.85);
+        z-index:9999;
+        overflow:auto;
+        ">
+        <button id="closePdfModal" style="
+            position:fixed;
+            top:20px;
+            right:30px;
+            font-size:28px;
+            color:white;
+            background:none;
+            border:none;
+            cursor:pointer;
+        ">
+            ✕
+        </button>
+
+        <div style="
+            display:flex;
+            justify-content:center;
+            padding:80px 20px;
+        ">
+            <img id="pdfModalImage" style="
+                max-width:90vw;
+                max-height:90vh;
+                width:auto;
+                height:auto;
+                object-fit:contain;
+                box-shadow:0 0 20px rgba(0,0,0,0.6);
+                background:white;
+            ">
+
+        </div>
+    </div>
+
+
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/detail.js"></script>
+    <script src="/static/js/translations.js"></script>
+</body>
+</html>
